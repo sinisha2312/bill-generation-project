@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body> 
+    <div class="head">
+        <div class="input">
+            <input type="text" placeholder="0" id="display" readonly>
+        </div>
+       <div class="button">
+     
+    <table border="3" cellspacing="5" cellpadding="5">
+   
+    <tr class="row_1">
+        <td><button class="btn" onclick="myfunc('7')" >7</button></td>
+        <td><button class="btn" onclick="myfunc('8')" >8</button></td>
+        <td><button class="btn" onclick="myfunc('9')" >9</button></td>
+        <td><button class="btn" onclick="myfunc('*')" >*</button></td>
+    </tr>
+    <tr class="row_2">
+        <td><button class="btn" onclick="myfunc('4')" >4</button></td>
+        <td><button class="btn" onclick="myfunc('5')" >5</button></td>
+        <td><button class="btn" onclick="myfunc('6')" >6</button></td>
+        <td><button class="btn" onclick="myfunc('-')" >-</button></td>
+    </tr>
+    <tr class="row_3">
+        <td><button class="btn" onclick="myfunc('1')" >1</button></td>
+        <td><button class="btn" onclick="myfunc('2')" >2</button></td>
+        <td><button class="btn" onclick="myfunc('3')" >3</button></td>
+        <td><button class="btn" onclick="myfunc('+')" >+</button></td>
+    </tr>
+    <tr class="row_4">
+        <td colspan="2"><button class="btn" onclick="solve()">=</button></td>
+        <td><button class="btn" onclick="myfunc('0')">0</button></td>
+        <td><button class="btn" onclick="cleardisplay()">C</button></td>
+        
+    </tr>
+    </table>
+    </div>
+    </div>
+    <script type="text/javascript">
+        function myfunc(val){
+           
+             document.getElementById('display').value += val;
+        }
+        function  solve(){
+            let x = document.getElementById('display').value;
+            let y = eval(x);
+            document.getElementById('display').value=y;
+        }
+        function cleardisplay(){
+            document.getElementById('display').value = "";
+        }
+    </script>
+    
+</body>
+</html>

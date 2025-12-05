@@ -1,0 +1,90 @@
+datatype:
+   primitive=> number/integer
+               string
+               null
+               undefined
+
+  non_primitive=> object
+                  array
+                  function
+                  var a = new Date();
+variable declaration:
+    var
+    let
+    const 
+    
+javascript option notation-json:
+   storing the datas temporarily 
+ var a = {
+    [
+        {
+            id:102,
+            name:vijay,
+            age:20
+        }
+    ]
+}
+
+math:
+
+round the decimal:-
+math.floor()
+    .trunc()=>if negative +1
+    .ceil()=>if positive+1
+
+    .round()=>5 or above 5-+1
+    .random()
+    .sqrt()
+    .pow()=>math,pow(base,exponential)
+
+
+interval:-
+
+set interval  -  clear interval
+set timeout   -  clear timeout
+
+
+Promise
+
+new Promise(resolve_reject)
+  pending
+  resolve
+  reject
+
+  method:-
+    then 
+    catch 
+
+
+Exception handling:-
+   try    \     if
+   catch    --  else
+   throw  /     error-keyword
+
+   finally - however the code will run.
+
+  
+   Fetch/Axios:-
+   it's a tool.
+   API - Application Programming Interface
+      to connect the front end and back end. a Mediatior 
+      then store in the database.
+
+    fetch:-  
+        .then(response) true
+        .then(data)
+        .catch(error)
+
+        fetch('https://dummyjson.com')
+        .then(res){
+            return resjson()
+        }
+        .then(data){
+            console.log(data)
+        }
+        .catch(error){
+            console.log(error)
+        }
+
+
+

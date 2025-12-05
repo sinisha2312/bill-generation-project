@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function func(){
+            var a = document.getElementById('AK').value;
+            if (a>18) {
+                alert('matched');
+            }
+            else if(a==18){
+                alert('perfectly matched');
+            }
+            else{
+                alert('mis-matched');
+            }
+        }
+    </script>
+</head>
+<body>
+    <input type="text" id="AK">
+
+    <button onclick="func()" id="AS">check</button>
+    
+</body>
+</html>

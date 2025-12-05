@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   Tamil <input type="text" id="t1"><br><br>
+   English <input type="text" id="t2"><br><br>
+   Maths <input type="text" id="t3"><br><br>
+   Science <input type="text" id="t4"><br><br>
+   Social <input type="text" id="t5"><br><br>
+   <input type="button" value="calculate" onclick="calc()"> <br><br>
+   TOTAL <input type="text" id="t6"><br><br>
+   Average <input type="text" id="t7"><br><br>
+   Result <input type="text" id="t8"><br><br>
+   Grade <input type="text" id="t9">
+
+   <script>
+    function calc(){
+    var  t = parseInt(document.getElementById("t1").value);
+   var   e = parseInt(document.getElementById("t2").value);
+   var  m = parseInt(document.getElementById("t3").value);
+  var   s = parseInt(document.getElementById("t4").value);
+  var   o = parseInt(document.getElementById("t5").value);
+
+  if ( t>=35&&e>=35&&m>=35&&s>=35&&o>=35){
+    document.getElementById("t8").value = "pass";
+
+    }else{
+        document.getElementById("t8").value = "fail";
+    }
+
+     var x = parseInt(t)+ parseInt(e)+ parseInt(m)+ parseInt(s)+ parseInt(o) ;
+     document.getElementById("t6").value = x;
+
+
+     var y = parseInt(x/5) ;
+     document.getElementById("t7").value = y;
+
+    if (y==100,y>=90) {
+
+        document.getElementById("t9").value="O";
+
+        }
+    else if(y<=80,y>=75){
+
+        document.getElementById("t9").value="A";
+
+        }
+    else if (y<75,y>=50) {
+            
+        document.getElementById("t9").value="B";
+    
+        } 
+    else if(y<50,y>=35){
+        
+        document.getElementById("t9").value="C";
+    
+        }
+    else{
+        document.getElementById("t9").value="Below Average";
+    }    
+    
+    
+     
+    }
+   </script>
+</body>
+</html>

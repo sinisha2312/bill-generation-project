@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function alt(x){
+            document.getElementById("amt").value = x;
+            document.getElementById("qty").value =y;
+            
+        }
+        
+        
+    </script>
+</head>
+<body>
+    <select onchange=alt(this.value)>
+        <option value="0.00">Select a Product</option>
+        <option value="5.00">5star</option>
+        <option value="10.00">DairyMilk</option>
+        <option value="50.00">KinderJoy</option>
+    </select>
+   AMT <input type="text" id="amt">
+   QTY <input type="text" id="qty">
+    
+    <input type="button" value="total" id="total">
+</body>
+</html>

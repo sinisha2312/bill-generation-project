@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" id="t1">cm <br><br>
+    <button onclick="myfunc()">convert</button><br>
+    <input type="text" id="t2">inches
+
+    <script>
+        function myfunc(){
+            var a = document.getElementById("t1").value
+          
+            var b = a/2.54 ;
+              
+            var c= (b.toFixed(2));
+            document.getElementById("t2").value = c;
+         }
+
+    </script>
+</body>
+</html>

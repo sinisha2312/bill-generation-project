@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" id="t1"><br>
+    <button onclick=setTimeout(otp,5000)>OTP</button>
+    
+
+    <script>
+      
+        function otp(){
+            
+          document.getElementById("t1").value=Math.floor(Math.random()*10000);
+            
+        }
+        
+    </script>
+</body>
+</html>

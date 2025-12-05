@@ -1,0 +1,12 @@
+var a =10;
+var b =20;
+a++;
+--a;
+console.log("ans = "+a);
+// let e = "sini";
+// document.write(a+b);
+// document.write("<br>");
+// document.write(a+""+b);
+// var c=a+b;
+// console.log(c);
+// console.log("answer "+c);

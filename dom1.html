@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="t1"></p>
+
+    <input type="text" id="t2">
+
+    <button onclick="myfunc()">Click</button><br><br>
+
+
+    <input type="text" id="t3"><br>
+    <input type="text" id="t4"><br>
+    <button onclick="add()">Add</button>
+    <input type="text" id="t5">
+
+    <script>
+        document.getElementById("t1").innerHTML="Sinisha";
+
+        function myfunc()
+        {
+           var a= document.getElementById("t2").value;
+          alert(a);
+        }
+
+        function add(){
+            var a = document.getElementById("t3").value;
+            var b = document.getElementById("t4").value;
+            var c = parseInt(a)+parsent(b);
+            document.getElementById("t5").value=c;
+        }
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" id="t1" placeholder="enter a number">
+    <input type="button" value="get item" onclick="get()">
+    <input type="text" id="t2">
+    Rs: <input type="text" id="t3">
+
+    Qty: <input type="text" id="t4" placeholder="0">
+    <input type="button" value="get amt" onclick="amt()">
+    <input type="text" id="t5"> 
+    
+    <script>
+         function get(){
+            x = ["idly","poori","dosa"];
+            y = [10,20,30];
+            a = parseInt(document.getElementById("t1").value);
+            document.getElementById("t2").value = x[a-1];
+            document.getElementById("t3").value =y[a-1];
+            
+            
+
+        }
+        function amt(){
+            b= parseInt(document.getElementById("t4").value);
+            var z = parseInt(y[a-1])*parseInt(b);
+            document.getElementById("t5").value = z;
+        }
+        
+        
+    </script>
+</body>
+</html>

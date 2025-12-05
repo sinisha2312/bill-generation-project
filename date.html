@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <script>
+    function dw(x){
+        document.write(x);
+        document.write("<br>");
+    }
+    var d = new Date();
+    dw(d);
+
+    dw("Date : "+d.getDate());
+    dw("Month : "+d.getMonth());
+    dw("Year : "+d.getFullYear());
+    dw("Hours : "+d.getHours());
+    dw("Minutes : "+d.getMinutes());
+    dw("Seconds : "+d.getSeconds());
+    dw("DateString : "+d.toDateString());
+    dw("Time STring : "+d.toTimeString());
+
+   </script> 
+</body>
+</html>

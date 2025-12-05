@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    subject:
+    <select name="subject" id="subject">
+        <option value="">select subj</option>
+        <option value="Mat">Maths</option>
+        <option value="acc">Acc</option>
+        <option value="CA">CA</option>
+    </select>
+
+    Mark:
+    <select name="mark" id="mark">
+    <option value="">select mark</option>
+    <option value="35">Above 35</option>
+    <option value="50">Above 50</option>
+    <option value="90">Above 90</option>
+    </select>
+    <button onclick="dis()">get</button>
+    <script>
+        function dis(){
+            var subj = document.getElementById('subject').value;
+       // console.log(subj);
+
+            var mar = document.getElementById('mark').value;
+           // console.log(mar);
+            var text = subj;
+            var result = text.toLowerCase();
+            // console.log(result);
+
+            if (result == 'mat') {
+                if(mar == '90'){
+                    alert('get 50% discount for '+subj+' who got '+mar);
+                }
+                else if(mark == '50'){
+                    alert('get 30% dicount for '+subj+' who got '+mar);
+                }
+
+
+            }else{
+                alert('get 10% discount for '+subj+' who got '+mar);
+            }
+
+            if (result == 'acc') {
+                if(mar == '90'){
+                    alert('get 50% discount for '+subj+' who got '+mar);
+                }
+                else if(mark == '50'){
+                    alert('get 30% dicount for '+subj+' who got '+mar);
+                }
+
+
+            }else{
+                alert('get 10% discount for '+subj+' who got '+mar);
+            }
+            if (result == 'CA') {
+                if(mar == '90'){
+                    alert('get 50% discount for '+subj+' who got '+mar);
+                }
+                else if(mark == '50'){
+                    alert('get 30% dicount for '+subj+' who got '+mar);
+                }
+
+
+            }else{
+                alert('get 10% discount for '+subj+' who got '+mar);
+            }
+
+
+
+
+        }
+
+    </script>
+</body>
+</html>

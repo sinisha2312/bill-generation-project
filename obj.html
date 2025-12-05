@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <script>
+    // object by literal
+
+    sini ={
+        id:64,
+        name:"sinisha",
+        phNum:2345678901
+    }
+    document.write(sini.id+"-"+sini.name+"  ");
+
+// object by instance
+
+    var sini = new Object();
+    sini.id=64;
+    sini.name="sinisha";
+    sini.num=1234567890
+
+    document.write(sini.id+" "+sini.num);
+
+    // object constructor
+
+    const sinis ={
+        firstname:"sinisha",
+        lastname:"nagarajan",
+        id:123456,
+        
+        fullName : function(){
+            return this.firstname+" "+this.lastname;
+        } 
+    }
+    console.log(sinis.fullName());
+
+    
+
+
+</script> 
+</body>
+</html>

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" id="a1">
+    <button onclick="myfunc()">ok</button>
+    <script>
+        function myfunc() {
+            var a = parseInt(document.getElementById("a1").value);
+            i=10;
+            while (i<=a) {
+                document.write(i+"<br>");
+                i++;
+            }
+        }
+    </script>
+    
+</body>
+</html>

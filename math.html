@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function dw(x){
+        document.write(x);
+        document.write("<br>");
+    }
+        var n = 110.66;
+        dw("Absolute : "+Math.abs(n));
+        dw("Ceil : "+Math.ceil(n));
+        dw("Floor : "+Math.floor(n));
+        dw("Round : "+Math.round(n));
+        dw("sqrt of 25 : "+Math.sqrt(225));
+
+        dw(Math.min(18,3,7,17,2));
+        dw(Math.max(23,34,1.5));
+        dw(Math.pow(2,3));
+
+        dw("Random :"+Math.random());
+
+        x1=126.3456756;
+        dw(x1.toFixed(5));
+    </script>
+</body>
+</html>

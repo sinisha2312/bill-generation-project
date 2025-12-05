@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <p id="p"></p>
+    <script>
+
+        var arr =[]
+
+
+        fetch('https://dummyjson.com/products')
+        .then((res)=>{
+            return res.json()
+        })
+        .then((data)=>{
+            console.log(data.products);
+            arr.push(...data.products)
+             var a = arr.map((x)=> x.title + "-"+x.description)
+        document.getElementById("p").innerHTML = a;
+        })
+        .catch((err)=>{
+            console.log("error",err);
+            
+        })
+
+        console.log(arr);
+       
+    </script>
+</body>
+</html>

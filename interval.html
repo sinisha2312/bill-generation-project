@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="t1"></p>
+    <p id="t2"></p>
+    <button onclick="stop()">Stop</button>
+    <button onclick="stop1()">stop1</button>
+    <script>
+       function demo(){
+        var date = new Date();
+        document.getElementById("t1").innerHTML=date.toLocaleTimeString();
+       }
+
+       var a=setInterval(demo,1000);
+       
+       function stop(){
+        clearInterval(a);
+       }
+
+       document.write("<br>");
+
+       
+
+       var b=setTimeout(demo1,5000);
+       function demo1(){
+        document.getElementById("t2").innerHTML="Heyyyyy";
+       }
+       function stop1(){
+        clearTimeout(b);
+       }
+
+
+    </script>
+</body>
+</html>
